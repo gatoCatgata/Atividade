@@ -1,0 +1,21 @@
+body {
+    background-color: lightgray; /* Cor de fundo da página */
+    font-family: Arial; /* Tipo da fonte */
+}
+
+h1 {
+    color: blue; /* Cor do título */
+    text-align: center; /* Centraliza o texto */
+}
+
+p {
+    text-align: center; /* Centraliza o parágrafo */
+}
+
+.caixa {
+    background-color: white; /* Cor de fundo da caixa */
+    border: 1px solid black; /* Borda da caixa */
+    margin: 20px; /* Espaço externo */
+    padding: 20px; /* Espaço interno */
+    text-align: center; /* Centraliza o texto */
+}
